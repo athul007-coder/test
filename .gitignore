@@ -1,0 +1,8 @@
+# Ignore text file
+1.txt
+
+# Ignore environment files
+.env
+
+# Ignore dependencies
+node_modules/
